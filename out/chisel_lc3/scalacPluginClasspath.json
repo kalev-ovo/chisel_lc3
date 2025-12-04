@@ -1,0 +1,12 @@
+{
+    "value": [
+        "qref:949f323e:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalamacros/paradise_2.12.13/2.1.1/paradise_2.12.13-2.1.1.jar",
+        "qref:587db334:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/edu/berkeley/cs/chisel3-plugin_2.12.13/3.5.0-RC1/chisel3-plugin_2.12.13-3.5.0-RC1.jar",
+        "qref:43e41e3e:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-compiler/2.12.13/scala-compiler-2.12.13.jar",
+        "qref:735afa71:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-library/2.12.13/scala-library-2.12.13.jar",
+        "qref:cf92d572:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.12.13/scala-reflect-2.12.13.jar",
+        "qref:4c2cd91c:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-xml_2.12/1.0.6/scala-xml_2.12-1.0.6.jar"
+    ],
+    "valueHash": -1071928145,
+    "inputsHash": -1584983632
+}

@@ -1,0 +1,15 @@
+{
+    "value": [
+        "ref:2b59bd4c:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/utils.scala",
+        "ref:8456110c:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/Top.scala",
+        "ref:d23717a3:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/Controller.scala",
+        "ref:34e9fac4:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/DataPath.scala",
+        "ref:3ed70e18:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/Memory.scala",
+        "ref:60070ac5:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/Uart.scala",
+        "ref:138623fd:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/ALU.scala",
+        "ref:5c6aefe1:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/Regfile.scala",
+        "ref:da95df23:/home/lc3/Frontend/chisel_lc3/src/main/scala/LC3/Boot.scala"
+    ],
+    "valueHash": 965811251,
+    "inputsHash": 1786233074
+}

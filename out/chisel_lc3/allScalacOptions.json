@@ -1,0 +1,9 @@
+{
+    "value": [
+        "-Xplugin:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalamacros/paradise_2.12.13/2.1.1/paradise_2.12.13-2.1.1.jar",
+        "-Xplugin:/home/lc3/.cache/coursier/v1/https/repo1.maven.org/maven2/edu/berkeley/cs/chisel3-plugin_2.12.13/3.5.0-RC1/chisel3-plugin_2.12.13-3.5.0-RC1.jar",
+        "-Xsource:2.11"
+    ],
+    "valueHash": 962321081,
+    "inputsHash": 1489555837
+}

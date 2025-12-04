@@ -1,0 +1,15 @@
+{
+    "value": [
+        "ref:8c02df78:/home/lc3/Frontend/chisel_lc3/src/test/scala/example/Switch.scala",
+        "ref:b18d2980:/home/lc3/Frontend/chisel_lc3/src/test/scala/example/Reg.scala",
+        "ref:c4e9cc73:/home/lc3/Frontend/chisel_lc3/src/test/scala/example/Lookup.scala",
+        "ref:0c8a3f89:/home/lc3/Frontend/chisel_lc3/src/test/scala/example/Wire.scala",
+        "ref:2e754617:/home/lc3/Frontend/chisel_lc3/src/test/scala/example/Logic.scala",
+        "ref:24adf1cc:/home/lc3/Frontend/chisel_lc3/src/test/scala/IOMaptest.scala",
+        "ref:a7e9dc86:/home/lc3/Frontend/chisel_lc3/src/test/scala/ControllerTest.scala",
+        "ref:72b0fbfa:/home/lc3/Frontend/chisel_lc3/src/test/scala/RegfileTest.scala",
+        "ref:c76ba794:/home/lc3/Frontend/chisel_lc3/src/test/scala/ALUTest.scala"
+    ],
+    "valueHash": 118426010,
+    "inputsHash": 1906581717
+}

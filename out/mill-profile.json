@@ -1,0 +1,212 @@
+[
+    {
+        "label": "chisel_lc3.resources",
+        "millis": 9,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.scalaVersion",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "mill.scalalib.ZincWorkerModule.classpath",
+        "millis": 5,
+        "cached": true
+    },
+    {
+        "label": "mill.scalalib.ZincWorkerModule.worker",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.upstreamCompileOutput",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.sources",
+        "millis": 11,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.generatedSources",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.allSources",
+        "millis": 9,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.allSourceFiles",
+        "millis": 16,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.transitiveLocalClasspath",
+        "millis": 3,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.unmanagedClasspath",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.platformSuffix",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.compileIvyDeps",
+        "millis": 4,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.transitiveCompileIvyDeps",
+        "millis": 3,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.ivyDeps",
+        "millis": 4,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.mandatoryIvyDeps.overridden.mill.scalalib.JavaModule.mandatoryIvyDeps",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.scalaOrganization",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.scalaLibraryIvyDeps",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.mandatoryIvyDeps",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.transitiveIvyDeps",
+        "millis": 5,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.resolvedIvyDeps",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.compileClasspath",
+        "millis": 4,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.javacOptions",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.mandatoryScalacOptions",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.scalacPluginIvyDeps",
+        "millis": 3,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.enablePluginScalacOptions",
+        "millis": 3,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.scalacOptions",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.allScalacOptions",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.scalaCompilerClasspath",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.scalacPluginClasspath",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.compile",
+        "millis": 8387,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.localClasspath",
+        "millis": 6,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.runIvyDeps",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.resolvedRunIvyDeps",
+        "millis": 3,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.upstreamAssemblyClasspath",
+        "millis": 4,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.runClasspath",
+        "millis": 9,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.forkArgs",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.forkEnv.overridden.mill.scalalib.JavaModule.forkEnv",
+        "millis": 16,
+        "cached": false
+    },
+    {
+        "label": "chisel_lc3.forkEnv",
+        "millis": 3,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.forkWorkingDir",
+        "millis": 2,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.runUseArgsFile",
+        "millis": 1,
+        "cached": true
+    },
+    {
+        "label": "chisel_lc3.runMain",
+        "millis": 14511,
+        "cached": false
+    }
+]
